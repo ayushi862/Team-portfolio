@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Our Skills — Technologies and tools we use: HTML5, CSS3, JavaScript, Git, GitHub, and Responsive Design." />
+  <title>Our Skills — Team Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="pages.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">Team<span>.</span>Portfolio</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div style="display:flex; align-items:center; gap:8px;">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">☀️</button>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <section class="page-header">
+    <div class="container page-header-content">
+      <h1>Our Skills</h1>
+      <p>Technologies and tools we use to bring ideas to life.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="separator">›</span>
+        <span class="current">Skills</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS CONTENT ===== -->
+  <section class="section skills page-content" id="skills">
+    <div class="container">
+      <div class="skills-grid">
+
+        <!-- HTML5 -->
+        <div class="skill-card reveal" style="transition-delay: 0.1s;">
+          <div class="skill-icon html">🏗️</div>
+          <h3>HTML5</h3>
+          <p>Semantic markup and modern HTML standards for structuring accessible web content.</p>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="95%"></div>
+          </div>
+        </div>
+
+        <!-- CSS3 -->
+        <div class="skill-card reveal" style="transition-delay: 0.15s;">
+          <div class="skill-icon css">🎨</div>
+          <h3>CSS3</h3>
+          <p>Flexbox, Grid, animations, glassmorphism, and responsive design techniques.</p>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="90%"></div>
+          </div>
+        </div>
+
+        <!-- JavaScript -->
+        <div class="skill-card reveal" style="transition-delay: 0.2s;">
+          <div class="skill-icon js">⚡</div>
+          <h3>JavaScript</h3>
+          <p>DOM manipulation, event handling, ES6+ features, and interactive functionality.</p>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="85%"></div>
+          </div>
+        </div>
+
+        <!-- Git -->
+        <div class="skill-card reveal" style="transition-delay: 0.25s;">
+          <div class="skill-icon git">🔀</div>
+          <h3>Git</h3>
+          <p>Version control, branching strategies, merging, and collaborative workflows.</p>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="88%"></div>
+          </div>
+        </div>
+
+        <!-- GitHub -->
+        <div class="skill-card reveal" style="transition-delay: 0.3s;">
+          <div class="skill-icon github">🐙</div>
+          <h3>GitHub</h3>
+          <p>Pull requests, issue tracking, project boards, and code review processes.</p>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="87%"></div>
+          </div>
+        </div>
+
+        <!-- Responsive Design -->
+        <div class="skill-card reveal" style="transition-delay: 0.35s;">
+          <div class="skill-icon responsive">📱</div>
+          <h3>Responsive Design</h3>
+          <p>Mobile-first approach with media queries for seamless cross-device experiences.</p>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" data-width="92%"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <span class="footer-logo">Team.Portfolio</span>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="team.html">Team</a>
+          <a href="skills.html">Skills</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-divider"></div>
+        <p>&copy; 2026 Team Portfolio. All rights reserved.</p>
+        <p>Made with <span class="heart"></span> by Supriya, Ayushi, Riya &amp; Chhaya</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>

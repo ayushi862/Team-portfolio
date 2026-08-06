@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Our Team — We are passionate web developers dedicated to creating responsive and user-friendly websites." />
+  <title>About Us — Team Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="pages.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">Team<span>.</span>Portfolio</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div style="display:flex; align-items:center; gap:8px;">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">☀️</button>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <section class="page-header">
+    <div class="container page-header-content">
+      <h1>About Our Team</h1>
+      <p>Discover who we are, our mission, and what drives us to build amazing web experiences.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="separator">›</span>
+        <span class="current">About</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT CONTENT ===== -->
+  <section class="section about page-content" id="about">
+    <div class="container">
+      <div class="about-content">
+        <!-- Left - Visual Cards -->
+        <div class="about-visual reveal-left">
+          <div class="about-card-grid">
+            <div class="about-stat-card">
+              <div class="stat-icon">👩‍💻</div>
+              <div class="stat-number">4</div>
+              <div class="stat-label">Team Members</div>
+            </div>
+            <div class="about-stat-card">
+              <div class="stat-icon">📁</div>
+              <div class="stat-number">4+</div>
+              <div class="stat-label">Projects Built</div>
+            </div>
+            <div class="about-stat-card">
+              <div class="stat-icon">🛠️</div>
+              <div class="stat-number">6+</div>
+              <div class="stat-label">Technologies</div>
+            </div>
+            <div class="about-stat-card">
+              <div class="stat-icon">⭐</div>
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Dedication</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right - Text -->
+        <div class="about-text reveal-right">
+          <h3>Meet With Our Team</h3>
+          <p>
+            We are a passionate team of web developers dedicated to creating responsive and 
+            user-friendly websites. Our project demonstrates teamwork, collaboration, and 
+            version control using Git and GitHub.
+          </p>
+          <p>
+            Each member brings unique skills that come together to create something extraordinary — 
+            from frontend design and backend integration to project management and user experience.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon">🎨</div>
+              <span class="highlight-text">Modern & Responsive UI Design</span>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">🔀</div>
+              <span class="highlight-text">Git & GitHub Version Control</span>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">⚡</div>
+              <span class="highlight-text">Clean, Efficient Code Practices</span>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">🤝</div>
+              <span class="highlight-text">Agile Team Collaboration</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <span class="footer-logo">Team.Portfolio</span>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="team.html">Team</a>
+          <a href="skills.html">Skills</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-divider"></div>
+        <p>&copy; 2026 Team Portfolio. All rights reserved.</p>
+        <p>Made with <span class="heart"></span> by Supriya, Ayushi, Riya &amp; Chhaya</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>

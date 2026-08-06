@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Our Projects — Weather Dashboard, Recipe Finder, Expense Tracker, and Portfolio Website built with HTML, CSS, and JavaScript." />
+  <title>Projects — Team Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="pages.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">Team<span>.</span>Portfolio</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div style="display:flex; align-items:center; gap:8px;">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">☀️</button>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <!-- ===== PAGE HEADER ===== -->
+  <section class="page-header">
+    <div class="container page-header-content">
+      <h1>Featured Projects</h1>
+      <p>A showcase of projects we've built together using modern web technologies.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="separator">›</span>
+        <span class="current">Projects</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS CONTENT ===== -->
+  <section class="section page-content" id="projects">
+    <div class="container">
+      <div class="projects-grid">
+
+        <!-- Weather Dashboard -->
+        <div class="project-card reveal" style="transition-delay: 0.1s;">
+          <div class="project-image">
+            <img src="images/weather-dashboard.png" alt="Weather Dashboard" />
+            <div class="project-image-overlay"></div>
+          </div>
+          <div class="project-body">
+            <h3>Weather Dashboard</h3>
+            <p>
+              A real-time weather application that displays current conditions, forecasts, and interactive charts for any city worldwide.
+            </p>
+            <div class="project-tech">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>API</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/ayushi862/Weather-App" class="btn btn-primary btn-sm"><i class="fab fa-github"></i> GitHub</a>
+              <a href="weather-app-taupe-seven-15.vercel.app" class="btn btn-secondary btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recipe Finder -->
+        <div class="project-card reveal" style="transition-delay: 0.2s;">
+          <div class="project-image">
+            <img src="images/recipe-finder.png" alt="Recipe Finder" />
+            <div class="project-image-overlay"></div>
+          </div>
+          <div class="project-body">
+            <h3>Recipe Finder</h3>
+            <p>
+              Discover delicious recipes by ingredient or cuisine type. Features search, filtering, and step-by-step cooking instructions.
+            </p>
+            <div class="project-tech">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>REST API</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/ayushi862/Food-explorer" class="btn btn-primary btn-sm"><i class="fab fa-github"></i> GitHub</a>
+              <a href="https://food-explorer-z847.vercel.app/" class="btn btn-secondary btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Expense Tracker -->
+        <div class="project-card reveal" style="transition-delay: 0.3s;">
+          <div class="project-image">
+            <img src="images/expense-tracker.png" alt="Expense Tracker" />
+            <div class="project-image-overlay"></div>
+          </div>
+          <div class="project-body">
+            <h3>Expense Tracker</h3>
+            <p>
+              Track daily expenses with visual charts, category breakdowns, and budget management to stay on top of your finances.
+            </p>
+            <div class="project-tech">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>LocalStorage</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/riyaprakash70/expense-calculator" class="btn btn-primary btn-sm"><i class="fab fa-github"></i> GitHub</a>
+              <a href="https://riyaprakash70.github.io/netflix-homepage/day-3/" class="btn btn-secondary btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portfolio Website -->
+        <div class="project-card reveal" style="transition-delay: 0.4s;">
+          <div class="project-image">
+            <img src="images/portfolio-website.png" alt="Portfolio Website" />
+            <div class="project-image-overlay"></div>
+          </div>
+          <div class="project-body">
+            <h3>Learning-Platform</h3>
+            <p>
+              This very website! A modern, Multilingual-Learning-Platform-with-Gamification animations and responsive design.
+            </p>
+            <div class="project-tech">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Git</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/ayushi862/Multilingual-Learning-Platform-with-Gamification" class="btn btn-primary btn-sm"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="btn btn-secondary btn-sm"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <span class="footer-logo">Team.Portfolio</span>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="team.html">Team</a>
+          <a href="skills.html">Skills</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-divider"></div>
+        <p>&copy; 2026 Team Portfolio. All rights reserved.</p>
+        <p>Made with <span class="heart"></span> by Supriya, Ayushi, Riya &amp; Chhaya</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
